@@ -45,6 +45,17 @@ Terraform is a HashiCorp tool that is cloud-agnostic, which means you can use th
 
 ---
 ## Getting Started with Terraform
+---
+
+### 🛠️ Tech Stack
+
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![VPC](https://img.shields.io/badge/Amazon_VPC-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazon-ec2&logoColor=white)
+![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+
+---
 
 ### 1. Main Configuration (`main.tf`):
 This is the main file where we define which cloud provider we will be deploying resources to, in this case, AWS.
